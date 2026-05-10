@@ -1,0 +1,1773 @@
+/*
+|----------------------------------------------------------------------
+|       Media Queries
+|----------------------------------------------------------------------
+*/
+
+@media screen and (min-width:1200px) {}
+
+@media screen and (min-width:992px) and (max-width:1200px) {
+    /*_____ Home _____*/
+    #blocks .flexRow > .col1 {
+        padding: 10px;
+    }
+    #professional .flexRow > .col1 {
+        width: 55%;
+    }
+    #professional .flexRow > .col2 {
+        width: 45%;
+        padding-right: 10px;
+    }
+    #location .lst > li {
+        width: 25%;
+    }
+    /*_____ Common _____*/
+    #services #svsLst .lst > li {
+        width: 33.3334%;
+    }
+    #logOn > .image {
+        min-width: 400px;
+    }
+    #blog .flexRow > .col1,
+    #press .flexRow > .col1 {
+        width: 70%;
+    }
+    #blog .flexRow > .col2,
+    #press .flexRow > .col2 {
+        width: 30%;
+    }
+    #blog .lst > li,
+    #press .lst > li {
+        width: 50%;
+    }
+    #safety .company .ico {
+        width: 360px;
+        height: 360px;
+    }
+    #profile .flexRow > .col1 {
+        width: 60%;
+    }
+    #profile .flexRow > .col2 {
+        width: 40%;
+    }
+    #srch .headBlk {
+        display: flex;
+    }
+    #srch .internal {
+        height: initial;
+        min-height: initial;
+        flex-flow: wrap;
+    }
+    #srch .topHead {
+        display: flex;
+    }
+    #srch .internal > #formBlk {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        flex-flow: column;
+        width: auto;
+        min-width: initial;
+        border: 0;
+        opacity: 0;
+        visibility: hidden;
+        border-radius: 0;
+        transition: all ease 0.5s;
+        z-index: 100;
+    }
+    #srch .internal > #formBlk.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    #srch .internal > #srchBlk,
+    #srch .internal > #mapBlk {
+        width: 50%;
+        min-width: initial;
+        height: 100vh;
+        min-height: 500px;
+        margin: 0;
+    }
+    #srch .internal > #srchBlk {
+        border-top-right-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+    #srch .internal > #mapBlk {
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+    }
+    #srch .internal > #formBlk .inDiv {
+        flex: 1;
+        height: auto;
+    }
+
+
+    header .proIco .proName {
+        display: none;
+    }
+    #trans .blans {
+        flex-flow: wrap;
+    }
+    #trans .blans > li {
+        flex: none;
+        width: 33.3334%;
+    }
+}
+
+@media screen and (min-width:768px) and (max-width:991px) {}
+
+@media screen and (max-width:991px) {
+    /*_____ Navigation _____*/
+    html.move {
+        overflow: hidden !important;
+    }
+    body {
+        left: 0;
+    }
+    body.move {
+        overflow: hidden !important;
+        position: relative;
+        left: -250px;
+    }
+    header.move {
+        left: -250px;
+        right: 250px;
+    }
+    .toggle {
+        display: flex;
+    }
+    .logo {
+        display: flex;
+    }
+    nav {
+        position: fixed !important;
+        top: 0;
+        right: -250px;
+        bottom: 0;
+        width: 250px;
+        display: block;
+        margin: 0 !important;
+        background: #f5f6f8;
+        border-left: 1px solid #cfd7de;
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+    nav.move {
+        right: 0;
+    }
+    nav > ul {
+        display: block;
+        width: auto;
+        margin: 0 !important;
+    }
+    nav > ul > li {
+        display: block;
+        height: auto;
+        padding: 0;
+        border-bottom: 1px solid #eee;
+    }
+    nav > ul > li.miniLogo {
+        display: none;
+    }
+    nav > ul > li > a {
+        display: block;
+        height: 50px;
+        text-align: left;
+        margin: 0;
+        padding: 15px 20px 0;
+    }
+    nav > ul > li.btnLi > a.webBtn {
+        margin: 10px;
+    }
+    nav > ul > li.btnLi > a:not(.webBtn) {
+        background: transparent !important;
+        border: 0;
+        box-shadow: none !important;
+    }
+    header .proIco {
+        margin-right: 34px;
+    }
+    /*_____ Home _____*/
+    #banner .content {
+        max-width: none;
+    }
+    #blocks .flexRow {
+        flex-flow: wrap;
+    }
+    #blocks .flexRow > .col {
+        width: 100%;
+        padding: 10px;
+    }
+    #match .flexRow > .col1 {
+        width: 62%;
+        padding-right: 20px;
+    }
+    #match .flexRow > .col2 {
+        width: 38%;
+    }
+    #how .lst > li {
+        width: 60%;
+    }
+    #how .lst > li:nth-child(2) .inner {
+        flex-flow: column;
+    }
+    #how .lst > li:nth-child(2) .inner .icon {
+        margin: 0 auto 25px;
+    }
+    #how .lst > li .inner:before {
+        display: none;
+    }
+    #professional .flexRow > .col {
+        width: 100%;
+        padding: 10px 100px;
+    }
+    #location .lst > li {
+        width: 33.3334%;
+    }
+    footer .flexRow > .col {
+        width: 50%;
+        flex: none !important;
+    }
+    footer .flexRow > .col:nth-child(1) {
+        width: 100%;
+        min-width: initial;
+    }
+    /*_____ Common _____*/
+    #about .company .flexRow > .col {
+        width: 100%;
+    }
+    #about .weAre .lst > li {
+        width: 50%;
+    }
+    #about .founder .founderLst > li {
+        width: 100%;
+    }
+    #services #tblock .flexRow > .col {
+        width: 100%;
+    }
+    #services #tblock .flexRow > .col2 {
+        padding: 20px 10px 10px;
+    }
+    #services #svsLst .lst > li {
+        width: 50%;
+    }
+    #become #listing .flexRow > .col {
+        width: 100%;
+    }
+    #logOn > .image {
+        display: none;
+    }
+    #logOn .topHead {
+        padding: 0;
+    }
+    #logOn .topHead .navLnk {
+        margin-left: 0;
+    }
+    #help .head {
+        flex-flow: wrap;
+    }
+    #help .head > .content {
+        flex: none;
+        width: 100%;
+        text-align: center;
+        margin: 0 0 20px;
+    }
+    #help .srchBlk {
+        width: 60%;
+        min-width: initial;
+        margin: auto;
+    }
+    #help .flexRow > .col {
+        width: 50%;
+    }
+    #panaflex .company .flexRow > .col {
+        width: 100%;
+    }
+    #panaflex .company .flexRow > .col2 {
+        padding: 20px 10px 10px;
+    }
+    #panaflex .listing .lst > li {
+        width: 80%;
+    }
+    #panaflex .audience .outer {
+        flex-flow: column;
+    }
+    #panaflex .audience .outer > * {
+        width: 100%;
+        min-height: initial;
+    }
+    #panaflex .circles .lst > li {
+        width: 50%;
+    }
+    #panaflex .pitch .content h1 {
+        font-size: 38px;
+    }
+    #contact .flexRow > .col {
+        width: 100%;
+    }
+    #contact .flexRow > .col2 {
+        padding-left: 15px;
+    }
+    #blog .flexRow > .col,
+    #press .flexRow > .col {
+        width: 100%;
+    }
+    #blog .lst > li,
+    #press .lst > li,
+    #press .lst > li:nth-child(5n+1),
+    #press .lst > li:nth-child(5n+2),
+    #press .lst > li:nth-child(5n+3) {
+        width: 50%;
+    }
+    #press .lst > li:nth-child(0n+3) {
+        width: 100%;
+    }
+    #blog .articleLst > li,
+    #press .articleLst > li {
+        width: 50%;
+    }
+    #refer .flexRow > .col {
+        width: 100%;
+    }
+    #refer .spread {
+        padding: 30px 25%;
+    }
+    #safety .company .flexRow {
+        flex-flow: wrap;
+    }
+    #safety .company .flexRow > .col {
+        width: 100%;
+    }
+    #safety .company .flexRow > .col1 {
+        padding-right: 15px;
+    }
+    #safety .company .ico {
+        width: auto;
+        height: auto;
+        border-radius: 10px;
+    }
+    #safety .company .ico img {
+        border-radius: inherit;
+    }
+    #safety .company .content {
+        max-width: none;
+    }
+    #safety .sample .lst > li {
+        width: 100%;
+    }
+    #safety .listing .flexRow > .col {
+        width: 100%;
+    }
+    #profile .flexRow {
+        flex-flow: wrap-reverse;
+    }
+    #profile .flexRow > .col {
+        width: 100%;
+    }
+    #profile .proBlk .bTn {
+        flex-flow: nowrap;
+    }
+    #profile .proBlk {
+        margin-bottom: 15px;
+    }
+    #profile #proSide,
+    #profile #availblty {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: none;
+        background: #fff;
+        padding: 15px;
+        overflow: auto;
+        z-index: 40;
+    }
+    #profile #availblty {
+        padding: 20px;
+        margin: 0;
+        border-radius: 0;
+    }
+    #profile #proSide > .crosBtn,
+    #profile #availblty > .crosBtn {
+        display: flex;
+    }
+    #profile #availblty > .crosBtn {
+        top: 15px;
+        right: 10px;
+    }
+    #profile .fixedBtn {
+        display: flex;
+    }
+    #profile .availblty {
+        margin-top: 0;
+    }
+    #profile .availblty > .inr {
+        background: transparent;
+        margin: -20px -20px 0;
+        border-radius: 0;
+        box-shadow: none;
+    }
+    #profile .proBlk hr,
+    #profile .proBlk + .smTxt {
+        display: none;
+    }
+    #profile #proSide .smTxt {
+        display: block;
+    }
+    #profile .proBlk .btmBlk {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 2px 0 26px rgba(215, 222, 227, 0.4);
+        overflow: hidden;
+    }
+    #profile .proBlk .btmBlk .bTn + hr {
+        display: block;
+    }
+    #srch .internal {
+        height: initial;
+        min-height: initial;
+        flex-flow: wrap;
+    }
+    #srch .topHead {
+        display: flex;
+    }
+    #srch .headBlk {
+        display: flex;
+    }
+    #srch .internal > #formBlk {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        flex-flow: column;
+        width: auto;
+        min-width: initial;
+        border: 0;
+        opacity: 0;
+        visibility: hidden;
+        border-radius: 0;
+        transition: all ease 0.5s;
+        z-index: 100;
+    }
+    #srch .internal > #formBlk.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    #srch .internal > #srchBlk {
+        width: 100%;
+        min-width: initial;
+        height: auto;
+        min-height: 500px;
+        margin: 0;
+    }
+    #srch .internal > #srchBlk.height {
+        height: 100vh !important;
+    }
+    #srch .internal > #mapBlk {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: #fff;
+        opacity: 0;
+        visibility: hidden;
+        z-index: 10;
+    }
+    #srch .internal > #mapBlk.active {
+        opacity: 1;
+        visibility: visible;
+    }
+    #srch .topHead .sortLst > li.mapView {
+        display: block;
+    }
+    #srch .internal > #formBlk .inDiv {
+        flex: 1;
+        height: auto;
+    }
+    #membership .company .flexRow > .col1 {
+        padding-right: 40px;
+    }
+    #membership .company .content h1 {
+        font-size: 34px;
+    }
+    #guide .company .flexRow {
+        flex-flow: wrap;
+    }
+    #guide .company .flexRow > .col {
+        width: 100%;
+        padding: 15px;
+    }
+    #guide .company .content {
+        max-width: none;
+    }
+    #guide .tangle .lst > li,
+    #guide .listing .flexRow > .col {
+        width: 100%;
+    }
+    #guide .audience .outer {
+        flex-flow: column;
+    }
+    #guide .audience .outer > * {
+        width: 100%;
+        min-height: initial;
+    }
+    /*_____ Dashboard _____*/
+    #dashboard .topBlk .icoBlk h3 {
+        display: none;
+    }
+    #credit .inBlk {
+        flex-flow: column;
+    }
+    #credit .creditBlk {
+        margin: 30px 0 0;
+    }
+    #inbox .flexRow {
+        flex-wrap: wrap;
+    }
+    #inbox .flexRow > .col {
+        width: 100%;
+    }
+    #inbox .flexRow > .col1 {
+        min-width: 100px;
+    }
+    #inbox .flexRow > .col2 {
+        height: 0;
+    }
+    #inbox .barBlk,
+    #inbox .chatBlk {
+        border: transparent !important;
+    }
+    #inbox .chatPerson {
+        display: flex !important;
+        text-align: left;
+        padding: 15px;
+        justify-content: initial;
+    }
+    #inbox .barBlk .ico,
+    #inbox .chatBlk .ico {
+        margin-right: 15px;
+    }
+    #inbox .chatPerson .backBtn {
+        display: block;
+    }
+    #inbox .chatBlk {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: auto;
+        visibility: hidden;
+        opacity: 0;
+        border: 0;
+        border-radius: 0;
+        transition: all ease 0.5s;
+        z-index: 100;
+    }
+    #inbox .chatBlk.active {
+        visibility: visible;
+        opacity: 1;
+    }
+    #inbox .chatBlk .chat {
+        padding: 10px 15px 0;
+    }
+    #inbox .chatBlk .chat .buble {
+        max-width: 100%;
+    }
+    #inbox .chatPerson .backBtn {
+        display: block;
+    }
+    #inbox .chatBlk .write {
+        margin: 0 -20px -20px;
+        padding: 15px;
+        border-top: 1px solid #eee;
+    }
+    #inbox .chatBlk .write textarea {
+        max-height: 50px !important;
+    }
+    #inbox .inner,
+    #inbox .barBlk h3 {
+        padding: 15px;
+    }
+    #bookNow .outer {
+        flex-flow: column;
+    }
+    #bookNow .outer > .sideBlk {
+        width: 100%;
+        min-width: initial;
+        height: auto;
+        margin: 0 0 20px;
+    }
+
+
+
+
+
+    #panaflex .pitch .content {
+        max-width: 600px;
+    }
+    #not404 {
+        background-position: bottom right -100px, bottom left, 100% 0;
+        background-size: 400px, 14%, 80% auto;
+    }
+    #logScreen {
+        flex-flow: wrap;
+    }
+    #logScreen > .proBlk {
+        width: 100%;
+        min-width: initial;
+        margin: 0 0 20px;
+    }
+    
+    #trans .blans {
+        flex-flow: wrap;
+        margin: -10px;
+    }
+    #trans .blans > li {
+        width: 100%;
+        padding: 10px;
+    }
+    #favorites .flexRow > .col {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:767px) {
+    /*_____ All Site _____*/
+    h1 {
+        font-size: 24px;
+    }
+    h2 {
+        font-size: 20px;
+    }
+    h3 {
+        font-size: 18px;
+    }
+    h4 {
+        font-size: 15px;
+    }
+    p.pre {
+        font-size: 16px;
+    }
+    /*_____ Home _____*/
+    #banner {
+        padding: 120px 0 100px;
+    }
+    #banner .content h1 {
+        font-size: 28px;
+    }
+    #banner .content p {
+        font-size: 16px;
+    }
+    [data-form="main"] .nav-tabs > li > a {
+        /* font-size: 10px; */
+        flex-flow: column;
+        /* justify-content: center; */
+        text-align: center;
+    }
+    [data-form="main"] .nav-tabs > li > a > img {
+        margin: 0 auto 5px;
+    }
+    #plus .inner {
+        background-position: top left;
+        min-height: 340px;
+    }
+    #folio .image {
+        display: none;
+    }
+    #folio .outer {
+        display: block;
+    }
+    #folio .inside {
+        display: block;
+        width: auto;
+        min-width: initial;
+        min-height: initial;
+        padding: 40px;
+    }
+    #folio .inside:before {
+        display: none;
+    }
+    #match .flexRow {
+        flex-flow: wrap-reverse;
+    }
+    #match .flexRow > .col {
+        width: 100%;
+    }
+    #match .content {
+        margin-top: 20px;
+    }
+    #location .lst > li {
+        width: 33.3334%;
+    }
+    footer .flexRow > .col {
+        flex: none;
+        width: 100%;
+    }
+    footer .flexRow > .col:nth-last-child(1) {
+        padding: 15px;
+    }
+    footer h4 {
+        margin-bottom: 15px;
+    }
+    footer .lst > li {
+        margin-bottom: 8px;
+    }
+    .copyright {
+        margin-top: 40px;
+    }
+    /*_____ Common _____*/
+    #become #tblock .flexRow > .col {
+        width: 100%;
+        padding-right: 10px;
+    }
+    #become #tblock .flexRow > .col2 {
+        width: 60%;
+    }
+    #not404 {
+        background-size: contain, 24%, 80% auto;
+    }
+    #refer .spread {
+        padding: 30px;
+    }
+    #membership {
+        padding-top: 0;
+        overflow: hidden;
+    }
+    #membership .company .content {
+        text-align: center;
+    }
+    #membership .company .flexRow > .col {
+        width: 100%;
+        padding: 10px;
+    }
+    #guide .blocks h1 {
+        font-size: 30px;
+    }
+    /*_____ Dashboard _____*/
+    #dashboard .topBlk {
+        padding: 20px;
+    }
+    .jobBlk .lst > li {
+        padding: 20px 15px;
+    }
+    .jobBlk .lst > li:nth-child(1) {
+        padding-left: 15px;
+    }
+    .jobBlk .lst > li:nth-last-child(1) {
+        padding-right: 15px;
+    }
+    #payment .inner {
+        justify-content: center;
+    }
+    #payment .dropDown .dropLst {
+        left: 0;
+        max-width: 160px;
+        margin: auto;
+    }
+    .blockLst > table tr {
+        border-bottom: 1px solid #eee;
+    }
+    .blockLst > table tr > * {
+        display: block;
+        width: 100%;
+        padding: 3px 15px;
+        text-align: center;
+        border-bottom: 0;
+    }
+    .blockLst > table tr > *:nth-child(1) {
+        padding: 15px 15px 3px;
+    }
+    .blockLst > table tr > *:nth-last-child(1) {
+        padding: 3px 15px 15px;
+    }
+    .blockLst > table tr .name,
+    .blockLst > table tr .days,
+    .blockLst > table tr .orderId {
+        max-width: 260px;
+        margin: auto;
+    }
+    .blockLst > table tr .bTn {
+        justify-content: center;
+        margin-top: 0;
+    }
+    .blockLst > table tr .icoBlk {
+        flex-flow: column;
+    }
+    .blockLst > table tr .ico {
+        margin: 0 0 5px;
+    }
+    .blockLst > table tr .image {
+        margin: auto;
+    }
+    .blockLst > table tr .adres {
+        margin: auto;
+    }
+    #trans .blans {
+        flex-flow: column;
+        text-align: center;
+        margin: 0 -10px;
+    }
+    #trans .blans > li {
+        display: flex;
+        width: 100%;
+        padding: 10px;
+    }
+    #trans .blans > li > span {
+        flex: 1;
+        text-align: right;
+    }
+    #logScreen > .list > li,
+    #dashboard .tileLst > li {
+        width: 100%;
+    }
+
+
+
+
+
+
+
+    #become #tblock .content h1 {
+        font-size: 30px;
+    }
+    #become #tblock .flexRow > .col {
+        width: 100%;
+    }
+
+    #bookNow .faqLst {
+        display: none;
+    }
+}
+
+@media screen and (max-width:580px) {
+    /*_____ col-xx-? _____*/
+    .col-xx-12 {
+        width: 100%;
+    }
+    .col-xx-11 {
+        width: 91.66666667%;
+    }
+    .col-xx-10 {
+        width: 83.33333333%;
+    }
+    .col-xx-9 {
+        width: 75%;
+    }
+    .col-xx-8 {
+        width: 66.66666667%;
+    }
+    .col-xx-7 {
+        width: 58.33333333%;
+    }
+    .col-xx-6 {
+        width: 50%;
+    }
+    .col-xx-5 {
+        width: 41.66666667%;
+    }
+    .col-xx-4 {
+        width: 33.33333333%;
+    }
+    .col-xx-3 {
+        width: 25%;
+    }
+    .col-xx-2 {
+        width: 16.66666667%;
+    }
+    .col-xx-1 {
+        width: 8.33333333%;
+    }
+    /*_____ Home _____*/
+    #banner .content h1 {
+        font-size: 24px;
+    }
+    [data-form="main"] form .selectLst {
+        flex-flow: wrap;
+        margin: -1px;
+    }
+    [data-form="main"] form .selectLst > li {
+        width: 25%;
+        padding: 1px;
+    }
+    [data-form="main"] form .selectLst > li > .lnk {
+        padding: 13px 6px;
+    }
+    [data-form="main"] form .selectLst.daysLst {
+        flex-flow: nowrap;
+    }
+    #blocks .tileLst > li {
+        width: 100%;
+    }
+    #professional .flexRow > .col {
+        padding: 10px;
+    }
+    #location h1 {
+        text-align: left;
+    }
+    #location .lst > li {
+        width: 50%;
+    }
+    footer form + *,
+    footer .social {
+        justify-content: center;
+        text-align: center;
+    }
+    .copyright {
+        margin-top: 0;
+    }
+    .copyright .inner {
+        flex-flow: column;
+        align-items: center;
+        text-align: center;
+    }
+    .copyright p {
+        margin: 0 0 10px;
+    }
+    /*_____ Navigation _____*/
+    header .proIco .proName {
+        display: none;
+    }
+    /*_____ Common _____*/
+    .ckEditor figure,
+    .ckEditor p > img {
+        width: 220px !important;
+    }
+    .popup .list > li {
+        flex-flow: column;
+    }
+    .popup .list > li > div:nth-child(1) {
+        width: 100%;
+        min-width: 100px;
+        margin: 0 0 3px;
+    }
+    #about .weAre .lst > li {
+        width: 100%;
+    }
+    #about #listing .flexRow > .col {
+        width: 100%;
+    }
+    #services #tblock .content h1 {
+        font-size: 28px;
+    }
+    #services #svsLst .lst > li {
+        width: 100%;
+    }
+    #become #tblock .content h1 {
+        font-size: 29px;
+    }
+    #logOn > .logBlk {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    #help .srchBlk {
+        width: 100%;
+    }
+    #help .flexRow > .col {
+        width: 100%;
+    }
+    #not404 {
+        background-position: bottom right -160px, bottom left, 100% 0;
+        background-size: contain, 34%, 80% auto;
+    }
+    #panaflex .company .content h1 {
+        font-size: 32px;
+    }
+    #panaflex .strip p {
+        font-size: 20px;
+    }
+    #panaflex .audience .content h1 {
+        font-size: 32px;
+    }
+    #panaflex .audience .content p {
+        font-size: 18px;
+    }
+    #panaflex .pitch .content h1 {
+        font-size: 30px;
+    }
+    #contact form .head {
+        flex-flow: wrap;
+    }
+    #contact form .head > h4 {
+        flex: none;
+        width: 100%;
+        margin: 0 0 10px;
+    }
+    #contact form .head > .lblBtn {
+        flex: 1px;
+        margin-left: 0;
+        margin-right: 15px;
+    }
+    #contact form .bTn {
+        justify-content: center;
+    }
+    #blog .lst > li,
+    #press .lst > li,
+    #press .lst > li:nth-child(5n+1),
+    #press .lst > li:nth-child(5n+2),
+    #press .lst > li:nth-child(5n+3) {
+        width: 100%;
+    }
+    #safety .blocks h1 {
+        font-size: 30px;
+    }
+    #safety .discover .lst > li {
+        width: 100%;
+    }
+    #resources .content h1 {
+        font-size: 32px;
+    }
+    #resources .listing > li {
+        width: 100%;
+    }
+    #guide {
+        margin-bottom: -40px;
+    }
+    #guide .audience .content {
+        padding: 30px;
+    }
+    #guide .audience .content h1 {
+        font-size: 26px;
+    }
+    /*_____ Dashboard _____*/
+    #dashboard .topBlk {
+        padding: 30px 15px;
+    }
+    #dashboard .topBlk,
+    #dashboard .blkLst {
+        flex-flow: column;
+        text-align: center;
+    }
+    #dashboard .topBlk .icoBlk {
+        flex: none;
+        margin: 0 0 30px;
+    }
+    #dashboard .topBlk .icoBlk .ico {
+        margin: 0;
+    }
+    .jobBlk .lst {
+        flex-flow: wrap;
+    }
+    .jobBlk .lst > li {
+        width: 100%;
+        padding: 10px 15px;
+        text-align: center;
+    }
+    .jobBlk .lst > li:nth-child(1) {
+        padding-top: 25px;
+    }
+    .jobBlk .lst > li:nth-last-child(1) {
+        padding-bottom: 25px;
+    }
+    .jobBlk .lst > li .icoBlk {
+        flex-flow: column;
+    }
+    .jobBlk .lst > li .ico {
+        margin: 0 0 10px;
+    }
+    .jobBlk:after {
+        top: initial;
+        left: 0;
+        right: 0;
+        bottom: 20px;
+    }
+    #booking .topBlk {
+        flex-flow: column;
+        text-align: center;
+    }
+    #booking .topBlk .icoBlk {
+        flex-flow: column;
+        flex: none;
+        margin: 0 0 30px;
+    }
+    #booking .topBlk .icoBlk .ico {
+        margin: 0 0 10px;
+    }
+    #calendar .fc-scroller {
+        height: auto !important;
+        overflow: initial !important;
+    }
+    #calendar button.fc-basicWeek-button {
+        display: none;
+    }
+    #calendar h2 {
+        font-size: 20px;
+        margin: 15px 20px 0;
+    }
+    #profileSet .flexRow {
+        flex-flow: wrap;
+    }
+    #profileSet .flexRow > .col {
+        width: 100%;
+    }
+    #profileSet .flexRow > .col > h4 {
+        display: none;
+    }
+    #profileSet .imgLst > li {
+        width: 33.3334%;
+    }
+    #profileSet .dayLst > li .inner {
+        flex-flow: wrap;
+    }
+    #profileSet .dayLst > li .inner h5 {
+        width: 100px;
+        min-width: 100px;
+    }
+    #profileSet .dayLst > li .inner .flexGrp {
+        flex: 1;
+        margin-right: 50px;
+    }
+    .selectLst {
+        flex-flow: wrap;
+    }
+    .selectLst > li {
+        width: auto;
+        flex: auto;
+    }
+    #credit .topBlk {
+        flex-flow: wrap;
+    }
+    #credit .topBlk > h3 {
+        width: 100%;
+        flex: initial;
+        margin: 0 0 5px;
+    }
+    #credit .topBlk > .lblBtn {
+        flex: auto;
+        margin-left: 0;
+        margin-right: 15px;
+    }
+    #profile .sizeLst {
+        flex-flow: wrap;
+    }
+    #profile .sizeLst > li {
+        width: 50%;
+    }
+    #dash .head {
+        flex-flow: wrap;
+    }
+    #dash .head > h1 {
+        flex: none;
+        width: 100%;
+        margin: 0;
+    }
+    #dash .head > h1 + * {
+        margin-top: 10px !important;
+    }
+    #booking.bookDetail .imgLst > li {
+        width: 33.3334%;
+    }
+    #bookNow[data-request] .petBlk .dropLst > li > a {
+        flex-flow: wrap;
+    }
+    #bookNow .petBlk .dropLst > li > a > ul {
+        flex: 1;
+        min-width: 100%;
+        margin-top: 10px;
+    }
+    #bookNow .petBlk .dropLst > li > a > ul > li {
+        flex: auto;
+    }
+    #booking.bookDetail .list > li {
+        flex-flow: wrap;
+    }
+    #booking.bookDetail .list > li > div:nth-child(1) {
+        width: 100%;
+        min-width: initial;
+        margin: 0;
+    }
+    #bookNow .sumyBlk > .list > li > div:nth-child(2) {
+        text-align: left;
+    }
+    .blk ._header {
+        flex-flow: wrap;
+    }
+    .blk ._header h3 {
+        flex: none;
+        width: 100%;
+        margin: 0;
+    }
+    .blk ._header h3 + * {
+        margin-top: 10px !important;
+    }
+    #profileSet .blk ._header h3 + .info {
+        position: absolute;
+        top: 10px;
+        right: 20px;
+    }
+    #membership .company .content h1 {
+        font-size: 26px;
+    }
+}
+
+@media screen and (max-width:480px) {
+    /*_____ col-xx-? _____*/
+    .col-xx-12,
+    .col-xx-11,
+    .col-xx-10,
+    .col-xx-9,
+    .col-xx-8,
+    .col-xx-7,
+    .col-xx-6,
+    .col-xx-5,
+    .col-xx-4,
+    .col-xx-3,
+    .col-xx-2,
+    .col-xx-1 {
+        width: 100% !important;
+    }
+    .secHeading {
+        font-size: 22px;
+    }
+    /*_____ Home _____*/
+    #banner {
+        background-size: 200%;
+        background-position: right -200px bottom;
+    }
+    [data-form="main"] .interset {
+        padding: 20px 15px 15px;
+    }
+    [data-form="main"] .head {
+        flex-flow: wrap;
+        padding: 15px;
+        margin: -20px -15px 15px;
+    }
+    [data-form="main"] .head > h4 {
+        flex: none;
+        width: 100%;
+        margin: 0 0 5px;
+    }
+    [data-form="main"] .head > .lblBtn {
+        flex: 1px;
+        margin-left: 0;
+        margin-right: 15px;
+    }
+    [data-form="main"] .nav-tabs {
+        flex-flow: wrap;
+        border-bottom: 0;
+    }
+    [data-form="main"] .nav-tabs > li {
+        width: 50%;
+    }
+    [data-form="main"] .nav-tabs > li:nth-child(1) {
+        width: 100%;
+    }
+    [data-form="main"] .nav-tabs > li > a {
+        width: 100%;
+        font-size: 13px;
+        padding: 8px 2px;
+        margin-bottom: 2px;
+        border: 2px solid #eee;
+        border-radius: 4px;
+    }
+    [data-form="main"] .nav-tabs > li.active > a,
+    [data-form="main"] .nav-tabs > li a:hover {
+        border: 2px solid #ea1f66;
+    }
+    [data-form="main"] .nav-tabs > li > a em {
+        font-size: inherit;
+        margin-top: 0;
+    }
+    [data-form="main"] .nav-tabs > li > a em {
+        display: inline;
+    }
+    [data-form="main"] form .sizeLst li em,
+    [data-form="main"] form .flexGrp button em {
+        display: none;
+    }
+    #banner form .txtBox.bootstrap-select {
+        height: 46px;
+        font-size: 13px;
+        padding: 5px 16px 6px;
+        border-radius: 5px;
+    }
+    #how .lst > li {
+        width: 100%;
+    }
+    #how .lst > li .inner {
+        padding: 0;
+    }
+    #professional .proLst {
+        margin-bottom: 10px;
+    }
+    #professional .proLst > li {
+        width: 100%;
+        margin: 0 !important;
+    }
+    #folio .inside {
+        padding: 40px 20px;
+    }
+    #how .inner .icon {
+        max-width: 100px;
+        margin: 0 auto 15px;
+    }
+    /*_____ Common _____*/
+    .ckEditor figure,
+    .ckEditor p > img {
+        float: none !important;
+    }
+    #about .founder .inner {
+        flex-flow: column;
+    }
+    #about .founder .inner .ico {
+        margin: 0 0 20px;
+    }
+    .logBlk h2 {
+        font-size: 22px;
+    }
+    #logOn .topHead .logo {
+        width: 170px;
+    }
+    #logOn .topHead .navLnk span {
+        display: none;
+    }
+    #panaflex .circles .lst {
+        margin: -15px;
+    }
+    #panaflex .circles .lst > li {
+        width: 100%;
+        padding: 15px;
+    }
+    #panaflex .audience .content {
+        padding: 30px;
+    }
+    #panaflex .pitch .content h1 {
+        font-size: 26px;
+    }
+    #panaflex .pitch .bTn > * {
+        width: 100%;
+    }
+    #blog .articleLst > li,
+    #press .articleLst > li {
+        width: 100%;
+    }
+    #safety .blocks h1 {
+        font-size: 26px;
+    }
+    #resources .listing > li .inner {
+        padding: 0;
+    }
+    #resources .newsBlk {
+        flex-flow: wrap;
+    }
+    #resources .newsBlk .image {
+        width: 100%;
+        min-width: initial;
+        height: auto;
+    }
+    #resources .newsBlk .cntnt {
+        padding: 20px 0 0;
+    }
+    .newsBlk .cntnt p {
+        height: auto;
+    }
+    #profile .proBlk .bTn {
+        flex-flow: wrap;
+    }
+    #profile ._list > li {
+        width: 100%;
+    }    
+    #bookNow .blk {
+        padding: 15px;
+    }
+    .gender > .auto {
+        align-self: center;
+    }
+    .gender .lblBtn {
+        margin-left: 15px;
+    }
+    /*_____ Dashboard _____*/
+    #dash .head {
+        flex-flow: wrap;
+    }
+    #dash .head > * {
+        width: 100%;
+    }
+    #dash .head > h1 {
+        flex: none;
+        margin: 0 !important;
+    }
+    #dash .head > .bTn {
+        margin: 0;
+    }
+    #dash .head > .bTn > * {
+        width: 100%;
+        margin: 2px 0;
+    }
+    #dash .head > *,
+    #dash .head > .bTn {
+        margin-top: 15px;
+    }
+    #booking .topBlk .blkLst {
+        flex-flow: column;
+    }
+    #booking .btnBlk h5 {
+        font-size: 18px;
+    }
+    .payType .topHead {
+        flex-flow: column;
+        align-items: initial;
+    }
+    .payType .topHead h4 {
+        font-size: 16px;
+        margin: 0 0 10px;
+    }
+    .cardStrip .cardLst > li:nth-child(n+5) {
+        display: none;
+    }
+    #schedule .blk {
+        padding: 10px;
+    }
+    #calendar .fc-basic-view .fc-day-number,
+    #calendar .fc-basic-view .fc-week-number {
+        padding: 4px 5px;
+    }
+    #calendar .fc-day-number {
+        font-size: 16px;
+    }
+    #calendar button.fc-basicDay-button {
+        display: none;
+    }
+    #calendar .fc-month-view table tr th.fc-day-header * {
+        display: none;
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(1):before {
+        content: 'S';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(2):before {
+        content: 'M';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(3):before {
+        content: 'T';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(4):before {
+        content: 'W';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(5):before {
+        content: 'T';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(6):before {
+        content: 'F';
+    }
+    #calendar .fc-month-view table tr th.fc-day-header:nth-child(7):before {
+        content: 'S';
+    }
+    #credit .creditBlk .topHead .cardLst > li:nth-child(n+4) {
+        display: none;
+    }
+    #credit .creditBlk .bTn {
+        justify-content: center;
+    }
+    .notiBlk > .inner {
+        padding: 15px;
+        align-items: initial;
+    }
+    .notiBlk > .inner .ico {
+        width: 44px;
+        min-width: 44px;
+        height: 44px;
+        margin-right: 15px;
+    }
+    .notiBlk > .inner .cntnt p {
+        font-size: 15px;
+    }
+    #profileSet .imgLst > li {
+        width: 50%;
+    }
+    #profileSet .filters .ctgLst > li {
+        width: 100%;
+    }
+    #profileSet .dayLst > li .inner h5 {
+        width: 100%;
+        margin: 0 0 5px;
+    }
+    #profileSet .dayLst > li .inner .flexGrp {
+        margin-right: 10px;
+    }
+    #profileSet .dayLst > li .inner .flexGrp > .unavail {
+        justify-content: initial;
+    }
+    .svcBlk {
+        padding: 15px;
+    }
+    .svcBlk .inner {
+        flex-flow: wrap;
+    }
+    .svcBlk .icoBlk {
+        flex: 1;
+        order: -1;
+    }
+    .svcBlk .txt {
+        width: 100%;
+        flex: none;
+        margin: 20px 0 0;
+    }
+    /* .svcBlk .switchBtn, */
+    .svcBlk.rateBlk .txtGrp {
+        order: -1;
+    }
+    .svcBlk.rateBlk .txtGrp {
+        margin: 0;
+    }
+    #sit .imgLst > li,
+    #myPets .imgLst > li {
+        width: 50%;
+    }
+    #inbox .barBlk .frnds > li .cntnt {
+        max-width: 140px;
+    }
+    .srchItm {
+        flex-flow: wrap;
+    }
+    .srchItm > .icoBlk {
+        margin: 0 0 15px;
+    }
+    .srchItm > .icoBlk .ico {
+        margin-bottom: 10px;
+    }
+    .srchItm > .txt {
+        width: 100%;
+    }
+    .srchItm > .txt .slogan {
+        padding-right: 0;
+    }
+    #profile .proBlk .srchItm > .icoBlk {
+        margin: 0 auto 10px;
+    }
+    #profile .proBlk .srchItm > .txt > * {
+        padding-right: 0 !important;
+        text-align: center;
+        justify-content: center;
+    }
+    #bookNow [data-form="main"] .nav-tabs > li {
+        margin: 0 !important;
+        padding: 1px;
+    }
+
+
+
+
+
+    #panaflex .pitch .content h1,
+    #panaflex .company .content h1,
+    #panaflex .audience .content h1 {
+        font-size: 30px;
+    }
+    #panaflex .circles .lst {
+        margin: -15px;
+    }
+    #panaflex .circles .lst > li {
+        width: 100%;
+        padding: 15px;
+    }
+    #not404 .inside .icon {
+        font-size: 100px;
+    }
+    #profile .sizeLst > li {
+        width: 33.3334%;
+        flex: none;
+    }
+    .logBlk .webBtn:not(.googleBtn) {
+        width: 100%;
+    }
+    #jobs .nav-tabs,
+    #trans .nav-tabs,
+    #booking .nav-tabs {
+        flex-flow: wrap;
+        margin: -2px;
+    }
+    #jobs .nav-tabs:before,
+    #jobs .nav-tabs:after,
+    #trans .nav-tabs:before,
+    #trans .nav-tabs:after,
+    #booking .nav-tabs:before,
+    #booking .nav-tabs:after {
+        display: none !important;
+    }
+    #jobs .nav-tabs > li,
+    #trans .nav-tabs > li,
+    #booking .nav-tabs > li {
+        float: none;
+        width: 50%;
+        padding: 2px;
+        margin: 0;
+        text-align: center;
+    }
+    #jobs .nav-tabs > li > a,
+    #trans .nav-tabs > li > a,
+    #booking .nav-tabs > li > a {
+        margin: 0 !important;
+    }
+    #booking.bookDetail .imgLst > li {
+        width: 50%;
+    }
+    .aditionLst > li {
+        flex-flow: wrap;
+    }
+    .aditionLst > li > div:nth-child(1) {
+        flex: none;
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    .aditionLst > li .txtGrp {
+        order: initial !important;
+        margin: 0 !important;
+    }
+
+    
+    #profile .aditionLst > li {
+        flex-flow: nowrap;
+    }
+    #profile .aditionLst > li > div:nth-child(1) {
+        flex: 1;
+        margin-bottom: 0;
+    }
+}
+
+@media screen and (max-width:380px) {
+    /*_____ All Site _____*/
+    p.pre {
+        font-size: 15px;
+    }
+    /*_____ Navigation _____*/
+    #msgBtn,
+    #notiBtn {
+        display: none;
+    }
+    header .proIco .proDrop > li.mobile {
+        display: block;
+    }
+    /*_____ Home _____*/
+    #banner .content h1 {
+        font-size: 22px;
+    }
+    #banner form .head {
+        flex-flow: wrap;
+    }
+    .selectLst > li > .lnk small {
+        margin-left: 0;
+    }
+    #blocks .graphBlk {
+        padding-left: 55px;
+    }
+    #blocks .graphBlk:before {
+        left: -30px;
+        width: 80px;
+        height: 80px;
+    }
+    #plus .inner {
+        padding: 20px;
+    }
+    #location .lst > li {
+        width: 100%;
+    }
+    /*_____ Common _____*/
+    .popup ._inner {
+        padding: 15px;
+    }
+    .logBlk h2 {
+        font-size: 20px;
+    }
+    #logOn .topHead .navLnk .webBtn {
+        padding: 10px 20px 0;
+        min-width: initial;
+    }
+    #help .nav-tabs > li > a {
+        padding: 0 20px 15px;
+    }
+    #help .pitch .content h1 {
+        font-size: 20px;
+    }
+    #panaflex .listing .lst > li {
+        width: 100%;
+    }
+    #safety .discover .inner {
+        padding: 0;
+    }
+    #safety .sample .lst > li .cntnt h3 {
+        font-size: 18px;
+    }
+    #safety .sample .lst > li .cntnt p {
+        font-size: 16px;
+    }
+    #resources .content h1 {
+        font-size: 28px;
+    }
+    .review .icoTxt {
+        flex-flow: column;
+    }
+    .review .icoTxt h4 {
+        margin-bottom: 0;
+    }
+    .review .icoTxt .date {
+        margin-bottom: 5px;
+    }
+    #profileSet .dayLst > li .inner .flexGrp > em {
+        font-size: 13px;
+        margin: 0 5px;
+    }
+    #membership .company .smBlk {
+        width: auto;
+        min-width: initial;
+    }
+    #membership .company .content h1 {
+        font-size: 26px;
+    }
+    #guide .blocks h1 {
+        font-size: 26px;
+    }
+    #guide .audience .content {
+        padding: 20px;
+    }
+    #guide .audience .content h1 {
+        font-size: 22px;
+    }
+    #credit .planBlk:before {
+        width: 80px;
+        height: 80px;
+    }
+    #credit .planBlk {
+        padding-left: 80px;
+    }
+    #credit .planBlk .headSet {
+        display: block;
+    }
+    #credit .planBlk .headSet h4 {
+        margin: 0 0 5px;
+    }
+    #credit .creditBlk .topHead h2 {
+        font-size: 16px;
+    }
+    .srchItm > .txt h2 > span em {
+        display: none;
+    }
+}
+
+@media screen and (max-width:320px) {
+    /*_____ Home _____*/
+    [data-form="main"] form .selectLst > li {
+        width: 50%;
+    }
+}
+
+/*
+|----------------------------------------------------------------------
+|       Media Queries Height
+|----------------------------------------------------------------------
+*/
+
+@media screen and (max-height:420px) {
+}
+
+@media screen and (min-height:768px) {
+}
+
+@media screen and (min-height:1040px) {
+}
